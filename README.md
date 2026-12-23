@@ -19,3 +19,7 @@ Choose the circular arrows next to Minimize, then **Check now**. Stable skips pr
 OpenRGB is optional and installed separately. When enabled, startup discovery reads an existing SDK on this PC. Review detected parts and confirm wiring before mapping devices. Effects and LED tests are previews. CriticalRGB does not start a server, install drivers or write lighting changes to hardware.
 
 This repository distributes Windows releases. CriticalRGB is a product of Critical Error Computing.
+
+## Support development
+
+[Support development](https://www.criticalerrorcomputing.com/pages/support-development?source=criticalrgb-github) with an optional one-time contribution.
